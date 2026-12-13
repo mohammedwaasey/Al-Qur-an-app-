@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Unpack Android project
-        run: unzip -o al-quran-android-apk-builder.zip -x ".github/*"
+        run: unzip -o "al-quran-android-apk-builder (1).zip" -x ".github/*"
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
